@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\controllers\\incidenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\controllers\\incidenciascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\catcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\catcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\dtos\\incidenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\dtos\\incidenciadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\controllers\\accesocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\authapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\authapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\incidencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\incidencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\dtos\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\dtos\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\dtos\\updateestadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\dtos\\updateestadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\catseveridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\catseveridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\custom\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\custom\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|d:\\archivos\\trabajo pruebas\\afp crecer\\authapitest\\authapitest\\authapitest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6C94986A-5F7D-4229-9951-44D03098D3DA}|AuthApiTest\\AuthApiTest.csproj|solutionrelative:authapitest\\authapitest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CatCategoria.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\CatCategoria.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\CatCategoria.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\CatCategoria.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\CatCategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:22:55.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Incidencia.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\Incidencia.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\Incidencia.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\Incidencia.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\Incidencia.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:18:13.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "AuthApiTest\\appsettings.Development.json",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\appsettings.Development.json",
+              "RelativeToolTip": "AuthApiTest\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T08:09:13.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Controllers\\UsuariosController.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "AuthApiTest\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAmwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:52:13.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\DTOs\\UsuarioDTO.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\UsuarioDTO.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\DTOs\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:34:38.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthApiContext.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\AuthApiContext.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\AuthApiContext.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\AuthApiContext.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\AuthApiContext.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAuwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:39:02.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IncidenciasController.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Controllers\\IncidenciasController.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Controllers\\IncidenciasController.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Controllers\\IncidenciasController.cs",
+              "RelativeToolTip": "AuthApiTest\\Controllers\\IncidenciasController.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAADwv4gAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T16:52:55.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccesoController.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Controllers\\AccesoController.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Controllers\\AccesoController.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Controllers\\AccesoController.cs",
+              "RelativeToolTip": "AuthApiTest\\Controllers\\AccesoController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCEAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:38:54.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Program.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Program.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Program.cs",
+              "RelativeToolTip": "AuthApiTest\\Program.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAE8AAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:44:52.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthApiTest\\appsettings.json",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\appsettings.json",
+              "RelativeToolTip": "AuthApiTest\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-13T18:37:35.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IncidenciaDTO.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\IncidenciaDTO.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\DTOs\\IncidenciaDTO.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\IncidenciaDTO.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\DTOs\\IncidenciaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:25:21.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\DTOs\\LoginDTO.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T17:33:19.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CatSeveridad.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\CatSeveridad.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\CatSeveridad.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\CatSeveridad.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\CatSeveridad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:23:49.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateEstadoDTO.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\UpdateEstadoDTO.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\DTOs\\UpdateEstadoDTO.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\DTOs\\UpdateEstadoDTO.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\DTOs\\UpdateEstadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T17:26:14.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Models\\Usuario.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Models\\Usuario.cs",
+              "RelativeToolTip": "AuthApiTest\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:39:43.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Utilidades.cs",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Custom\\Utilidades.cs",
+              "RelativeDocumentMoniker": "AuthApiTest\\Custom\\Utilidades.cs",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\Custom\\Utilidades.cs",
+              "RelativeToolTip": "AuthApiTest\\Custom\\Utilidades.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:46:48.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthApiTest.csproj",
+              "DocumentMoniker": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\AuthApiTest.csproj",
+              "RelativeDocumentMoniker": "AuthApiTest\\AuthApiTest.csproj",
+              "ToolTip": "D:\\ARCHIVOS\\TRABAJO PRUEBAS\\AFP CRECER\\AuthApiTest\\AuthApiTest\\AuthApiTest.csproj",
+              "RelativeToolTip": "AuthApiTest\\AuthApiTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-13T16:45:32.972Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
